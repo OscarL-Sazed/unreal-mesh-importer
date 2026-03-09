@@ -1,0 +1,89 @@
+{
+  "version": "25.9.2",
+  "description": "Maps asset names to destination sub-folders under the Props root. Each entry has a folder name, keywords for matching, and a default fallback.",
+  "root_suffix": "Props",
+  "folders": [
+    {
+      "folder": "Barrel",
+      "keywords": ["barrel", "bucket", "drum", "oilbarrel", "keg"]
+    },
+    {
+      "folder": "Barrier",
+      "keywords": ["barrier", "guardrail", "roadblock", "bollard", "concreteblock", "concretebarrier"]
+    },
+    {
+      "folder": "Box",
+      "keywords": ["box", "woodbox", "woodenbox", "cardboard", "crate", "suitcase", "storagebox"]
+    },
+    {
+      "folder": "Container",
+      "keywords": ["container", "tank", "watertank", "pump", "rolloff", "plastcontainer", "bin", "dumpster"]
+    },
+    {
+      "folder": "Decal",
+      "keywords": ["decal", "meshdecal", "marking", "markingline", "asphaltconnection", "complane"]
+    },
+    {
+      "folder": "Decoration",
+      "keywords": ["decoration", "flag", "candle", "parasol", "umbrella", "ladder", "cablereel", "billboard", "stationery", "banner", "poster", "ornament"]
+    },
+    {
+      "folder": "Electronic",
+      "keywords": ["electronic", "electricbox", "electric", "switchboard", "fuse", "circuitbreaker", "junction", "panel"]
+    },
+    {
+      "folder": "Fence",
+      "keywords": ["fence", "chainlink", "railing", "gate", "grate", "grille", "fencing"]
+    },
+    {
+      "folder": "Furniture",
+      "keywords": ["furniture", "chair", "table", "bench", "stool", "sofa", "couch", "bed", "shelf", "cabinet", "dresser", "drawer", "armchair", "barstool", "desk", "glasstable", "dining"]
+    },
+    {
+      "folder": "Lighting",
+      "keywords": ["light", "lighting", "lamp", "streetlight", "spotlight", "walllight", "walllamp", "trafficlight", "tubelight", "recessedlight", "warninglight", "lantern", "chandelier", "sconce"]
+    },
+    {
+      "folder": "Machinery",
+      "keywords": ["machinery", "crane", "gantrycrane", "towercrane", "turbine", "windturbine", "scissorslift", "forklift", "conveyor", "generator", "compressor", "railroad", "railroadswitch"]
+    },
+    {
+      "folder": "Military",
+      "keywords": ["military", "sandbag", "ammo", "weapon", "camo", "army", "militarycrate", "militarytrunk", "bunker", "trench"]
+    },
+    {
+      "folder": "Module",
+      "keywords": ["module", "building", "pipeline", "gutter", "gantryframe", "pipe", "block", "industry", "zone"]
+    },
+    {
+      "folder": "Office",
+      "keywords": ["office", "keyboard", "laptop", "monitor", "printer", "officelamp", "officetable", "toolbox", "shelf", "receptiondesk", "kitchenchair", "kitchentable", "metalshelf", "sticker"]
+    },
+    {
+      "folder": "Road",
+      "keywords": ["road", "manhole", "curb", "sidewalk", "pavement", "asphalt", "gutter_road", "drain"]
+    },
+    {
+      "folder": "Sign",
+      "keywords": ["sign", "roadsign", "logo", "commonlogo", "ledscreen", "screen", "billboard_sign", "trafficsign", "streetsign", "neon"]
+    },
+    {
+      "folder": "Street",
+      "keywords": ["street", "speedbump", "treebase", "hydrant", "firehose", "trashcan_street"]
+    },
+    {
+      "folder": "Structure",
+      "keywords": ["structure", "tower", "electricaltower", "shelter", "guardbooth", "booth", "toilet", "portabletoilet", "roofwindow", "scaffold", "platform"]
+    },
+    {
+      "folder": "Sundries",
+      "keywords": ["sundry", "sundries", "tarp", "woodplank", "plank", "cementboard", "fender", "pipesstack", "rope", "chain_sundry", "rag", "debris", "junk", "misc"]
+    },
+    {
+      "folder": "Toy",
+      "keywords": ["toy", "ball_toy", "balloon", "bear", "bunny", "duck", "doll", "frog", "stuffed", "plush", "figurine"]
+    }
+  ],
+  "default_folder": "Decoration",
+  "notes": "Matching uses same keyword scoring as phys_material_map. Default is Decoration (catch-all for miscellaneous props). The folder name is relative to the Props root — final path will be {base}/Props/{folder}."
+}
